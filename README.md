@@ -17,4 +17,16 @@ The 40,000 records belong to 10,000 unique customer profiles (4 snapshots per cu
 - Perform model selection, feature tuning, and probability calibration on the remaining 80% using `StratifiedGroupKFold`.
 
 ## Datasets
-- Data dictionary & project brief (`fin_stress_data_
+- Data dictionary & project brief (`fin_stress_data_dictionary.csv`, `project_description.txt`): `data/`
+- Labeled training dataset (`fin_stress_train.csv`): [Download from Google Drive](https://drive.google.com/drive/folders/1e6pCP1leRiuH_cr-loS2zNW_KV_Na5vL?usp=sharing)
+
+## Folder Structure
+- `data/` — Data dictionary, project brief, and Drive link to `fin_stress_train.csv`
+- `notebooks/` — Numbered EDA, M1–M6 feature engineering, and modeling notebooks
+- `outputs/` — Exported charts (PNG) and model evaluation summaries
+- `deliverables/` — Project report, presentation slides, and active-member cover page
+
+## Rules
+1. Upload work via a Pull Request (do not overwrite `main` directly).
+2. All code and writing must be 100% original (no plagiarism or AI-generated copy-paste).
+3. Only active contributors with completed tasks will be listed on the cover page.
