@@ -1,0 +1,1 @@
+These files, code and interpretations were prepared with ChatGPT. The portal prohibits AI-generated submission content. Do not misrepresent authorship. No team member is credited with unverified work. The group leader should confirm active contributors and facilitator guidance before submission.

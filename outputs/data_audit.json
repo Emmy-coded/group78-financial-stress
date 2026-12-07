@@ -1,0 +1,10 @@
+{
+  "rows": 40000,
+  "columns": 184,
+  "missing": 0,
+  "duplicates": 0,
+  "groups": 10000,
+  "positives": 6000,
+  "features": 235,
+  "development_test_group_overlap": 0
+}
