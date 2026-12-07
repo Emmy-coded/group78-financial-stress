@@ -1,3 +1,1 @@
-# AI assistance disclosure
-
-The pipeline and supporting materials were generated with ChatGPT and must not be represented as independently authored coursework. The institution's stated restrictions on AI-generated submissions still apply. Metrics originate from executed experiments. Raw datasets are not included.
+These files, code and interpretations were prepared with ChatGPT. The portal prohibits AI-generated submission content. Do not misrepresent authorship. No team member is credited with unverified work. The group leader should confirm active contributors and facilitator guidance before submission.

@@ -1,0 +1,11 @@
+Can you use mobile money transactions to spot early signs of financial hardship?
+Mobile money is central to everyday financial life across Africa. It helps millions of households and small businesses receive income, send money, pay bills, access services, and manage day-to-day expenses.
+
+But when financial pressure begins to build, customers often show early warning signs in their transaction behaviour before any formal default occurs. Detecting these signals early can help financial institutions provide timely support and reduce the risk of deeper financial hardship.
+
+Your task is to build a machine learning model that predicts which customers are likely to experience financial stress in the next 30 days, using six months of mobile money transaction history.
+Evaluation
+The challenge uses multi-metric evaluation. Your predictions will be evaluated against two error metrics: Log Loss and ROC-AUC. The final leaderboard score is the weighted average of the two metrics:
+
+Log Loss (60%): measures how well predicted probabilities match actual outcomes and penalises confident incorrect predictions.
+ROC-AUC (40%): measures how well the model ranks stressed customers above non-stressed customers

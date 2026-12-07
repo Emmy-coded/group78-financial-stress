@@ -1,0 +1,34 @@
+{'rows': 40000, 'columns': 184, 'missing': 0, 'duplicates': 0, 'groups': 10000, 'positives': 6000, 'features': 235, 'development_test_group_overlap': 0}
+Cross-validating financial dummy
+Cross-validating financial logistic
+Cross-validating financial random_forest
+Cross-validating financial lightgbm
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+Cross-validating financial catboost
+Cross-validating financial xgboost
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+{
+  "model": "lightgbm",
+  "calibration": "sigmoid",
+  "roc_auc": 0.864306250460551,
+  "log_loss": 0.29147909188398025,
+  "pr_auc": 0.6059553276177785,
+  "brier": 0.0875370427961156,
+  "f1": 0.5026852846401718,
+  "precision": 0.708018154311649,
+  "recall": 0.3896752706078268,
+  "accuracy": 0.8841341341341341,
+  "balanced_accuracy": 0.6806276515018224
+}

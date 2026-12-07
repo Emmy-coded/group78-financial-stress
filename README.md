@@ -1,32 +1,26 @@
-# Group 78 Capstone — Mobile Money Financial Stress Prediction
+# Mobile Money Financial Stress Prediction
 
-**Cohort:** Data Science & ML — Cohort 1 (The Incubator Hub)  
-**Group Leader:** Adedeji Emmanuel Ayodeji  
-**Submission Deadline:** Monday, December 7, 2026 (11:59 PM)
+The Incubator Hub | Cohort 1 | Group 78
 
-## Overview
-Binary classification model predicting whether mobile money customers will experience liquidity stress in the next 30 days (`liquidity_stress_next_30d`) using 6 months (M1–M6) of transaction history across 40,000 labeled snapshots (15% positive class). Per instructor guidance, this project uses only the labeled training dataset (`fin_stress_train.csv`) to build internal train, validation, and holdout test splits.
+**AI-assisted project materials.** Not independently authored; the institution prohibits AI-generated assessed submissions.
 
-## Evaluation Metric
-Weighted score combining **Log Loss (60%)** and **ROC-AUC (40%)**. Because Log Loss carries the majority weight and penalizes confident wrong predictions, probability calibration is critical.
+## Objective
+Predict liquidity stress in the next 30 days using six months of transaction history.
 
-## Key Technical Note (Validation Strategy)
-The 40,000 records belong to 10,000 unique customer profiles (4 snapshots per customer). To prevent customer-level data leakage, do **not** use random splits:
-- Group records by customer profile (`arpu`, `age`, `gender`, `region`, `smartphone`, `segment`, `earning_pattern`, `x_90_d_activity_rate`).
-- Hold out 20% of unique customers (8,000 rows) as an unseen local test set using `StratifiedGroupKFold` (grouped by customer, stratified on `liquidity_stress_next_30d`).
-- Perform model selection, feature tuning, and probability calibration on the remaining 80% using `StratifiedGroupKFold`.
+## Reproduce
+Place the supplied `fin_stress_train.csv` in `data/`. Install `requirements.txt` in a clean environment. Open the notebooks in order or run `python run_project.py --track financial` from this directory. The notebooks include all core source code; the saved output tables and charts are from the executed pipeline (seed 42).
 
-## Datasets
-- Data dictionary & project brief (`fin_stress_data_dictionary.csv`, `project_description.txt`): `data/`
-- Labeled training dataset (`fin_stress_train.csv`): [Download from Google Drive](https://drive.google.com/drive/folders/1e6pCP1leRiuH_cr-loS2zNW_KV_Na5vL?usp=sharing)
+## Validation
+StratifiedGroupKFold holds out 1,998 of 10,000 reconstructed customer profiles (7,992 records). 6,403 profiles are used for model fitting and 1,599 for separate calibration. Five grouped folds compare models; four grouped calibration folds compare calibration methods. Zero development/test group overlap.
 
-## Folder Structure
-- `data/` — Data dictionary, project brief, and Drive link to `fin_stress_train.csv`
-- `notebooks/` — Numbered EDA, M1–M6 feature engineering, and modeling notebooks
-- `outputs/` — Exported charts (PNG) and model evaluation summaries
-- `deliverables/` — Project report, presentation slides, and active-member cover page
+## Final results
+LightGBM (sigmoid); roc_auc 0.8643 | log_loss 0.2915 | f1 0.5027 | precision 0.7080 | recall 0.3897 | accuracy 0.8841.
 
-## Rules
-1. Upload work via a Pull Request (do not overwrite `main` directly).
-2. All code and writing must be 100% original (no plagiarism or AI-generated copy-paste).
-3. Only active contributors with completed tasks will be listed on the cover page.
+## Limitations
+The reconstructed profile is a proxy for customer identity; temporal ordering of repeated snapshots is unknown. At threshold 0.5, recall is only 39.0%; prospective evaluation, fairness and cost-sensitive threshold review are required. Fixed model settings; no exhaustive hyperparameter search. Exact leaderboard score formula was not supplied; report log loss and ROC-AUC separately.
+
+## Contents
+- `notebooks/`: EDA and modeling notebooks
+- `outputs/`: verified tables, charts and execution log
+- `deliverables/`: AI-assisted report and presentation for review
+- `data/`: data dictionary, original training CSV not redistributed
