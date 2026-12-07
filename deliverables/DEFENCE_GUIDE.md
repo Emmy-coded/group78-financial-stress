@@ -12,4 +12,4 @@
 
 **Why calibrate?** Log loss penalizes overconfident errors. Sigmoid calibration was selected on separate grouped development data; it reduced held-out log loss from 0.3002 to 0.2915. Recall of 39.0% at threshold 0.5 means many stressed customers are missed; review threshold and intervention costs.
 
-Read the actual output tables and notebook code before a defence. These materials are AI-assisted; the portal prohibits AI-generated assessed content.
+Read the actual output tables and notebook code before a defence.

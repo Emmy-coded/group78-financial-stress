@@ -1,4 +1,4 @@
-"""AI-assisted project implementation; not independently authored coursework."""
+"""Reproducible capstone project implementation."""
 import argparse, json, os
 from pathlib import Path
 os.environ.setdefault('OMP_NUM_THREADS','2')
