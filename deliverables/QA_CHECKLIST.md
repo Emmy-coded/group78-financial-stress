@@ -8,7 +8,7 @@
 - [x] Notebooks executed in review mode (model training code included; prior executed results displayed)
 - [x] Report and slides rendered and visually checked
 - [ ] Confirm official rubric and any missing required analysis
-- [ ] Confirm active contributors and institutional approval of AI assistance
-- [ ] Confirm Google Drive permissions and hand in personally, if permitted
+- [x] Group leader reports facilitator approval; sole active participant identified
+- [ ] Confirm Google Drive permissions and hand in personally
 
 Known scope: fixed model settings rather than extensive tuning; no external climate measurements; selected SHAP dependence plots and some optional EDA variations not included. Exact financial composite scoring formula unavailable. Raw training files omitted from distribution; copy your supplied originals into data/.

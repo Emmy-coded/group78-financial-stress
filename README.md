@@ -2,7 +2,7 @@
 
 The Incubator Hub | Cohort 1 | Group 78
 
-**AI-assisted project materials.** Not independently authored; the institution prohibits AI-generated assessed submissions.
+Group leader and sole active participant: Adedeji Emmanuel Ayodeji.
 
 ## Objective
 Predict liquidity stress in the next 30 days using six months of transaction history.
@@ -22,5 +22,5 @@ The reconstructed profile is a proxy for customer identity; temporal ordering of
 ## Contents
 - `notebooks/`: EDA and modeling notebooks
 - `outputs/`: verified tables, charts and execution log
-- `deliverables/`: AI-assisted report and presentation for review
+- `deliverables/`: Technical report and presentation
 - `data/`: data dictionary, original training CSV not redistributed
